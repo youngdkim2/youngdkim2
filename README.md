@@ -4,7 +4,6 @@
 
 B.S. Candidate in Data Science. Working at the intersection of **incomplete/noisy observational data**, **rigorous statistical validation**, and **working software prototypes**.
 
-> **Portfolio Hub (Notion)**: `<NOTION_PORTFOLIO_URL>`
 
 ---
 
