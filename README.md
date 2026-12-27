@@ -1,6 +1,6 @@
 # Daeyoung Kim
 
-BBA Candidate in Data Science. Working on statistical machine learning, causal decision modeling, and end-to-end web prototypes.
+BBA Candidate in Data Science. Working on ML, causal decision modeling, local LLM harnesses, and web engineering.
 
 - **Portfolio**: [juniper-pond-63b.notion.site/youngdkim2](https://juniper-pond-63b.notion.site/youngdkim2)
 
